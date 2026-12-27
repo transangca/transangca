@@ -1,8 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,17,29&height=140&section=header&text=SKILLS%20%26%20PROJECTS&fontSize=42&fontColor=71DFE7&animation=twinkling&fontAlignY=35" width="100%" alt="Banner" />
-
-  <h1>Kỹ năng lỏ và dự án ma</h1>
+  <h1>Kỹ năng mõm và dự án ma của tôi</h1>
 
 </div>
 
