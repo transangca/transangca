@@ -2,11 +2,9 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,17,29&height=140&section=header&text=SKILLS%20%26%20PROJECTS&fontSize=42&fontColor=71DFE7&animation=twinkling&fontAlignY=35" width="100%" alt="Banner" />
 
-  <h1>Kỹ năng & Dự án</h1>
+  <h1>Kỹ năng lỏ và dự án ma</h1>
 
 </div>
-
-## 🛠️ Kỹ năng
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,laravel,nodejs,react,vue,python,java,c,cpp,csharp,go,rust,unity,godot,unreal,docker,git,github,mysql,mongodb,postgresql,redis,cloudflare,figma,vscode,cursor,linux&perline=8&theme=dark" alt="Tech Stack Icons" />
