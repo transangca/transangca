@@ -38,7 +38,7 @@ Tốt nghiệp **FPT Polytechnic**, tôi là a **Full-stack Builder** kiểu "v�
 | :--- | :--- |
 | 🌐 **Web App & Website** | Thiết kế website chuẩn SEO, Landing / E-commerce / Admin Dashboard, JWT / TOTP 2FA, thanh toán VietQR, realtime chat, deploy Cloudflare Workers / VPS |
 | 📱 **Phần mềm & Desktop / Mobile** | Ứng dụng desktop, tool nội bộ, API service, tối ưu DB, đóng gói & tự động hóa CI/CD |
-| 🎮 **Game 2D / 3D** | Game逻辑 & gameplay, sprite/animation, physics, UI/HUD, Unity (C#), Godot (GDScript), Unreal (C++), WebGL / Three.js |
+| 🎮 **Game 2D / 3D** | Game logic & gameplay, sprite/animation, physics, UI/HUD, Unity (C#), Godot (GDScript), Unreal (C++), WebGL / Three.js |
 | 📈 **Chứng khoán & Dữ liệu** | Crawler dữ liệu thị trường, phân tích kỹ thuật, backtest chiến lược, dashboard biểu đồ, bot tín hiệu / TradingView Pine Script |
 | 🤖 **Bot & Automation** | Telegram Bot, Zalo OA / Zalo Bot, Discord Bot, webhook, cron job, tự động chăm sóc khách hàng & bán hàng (Sale/CRM flow) |
 | 💼 **Sales & Thương mại** | Xây phễu bán hàng, landing chuyển đổi, tích hợp thanh toán, quản lý đơn hàng, chăm sóc khách hàng tự động |
