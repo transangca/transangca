@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h1>Kỹ năng mõm và dự án ma của tôi</h1>
+  <h1>Kỹ năng MÕM và dự án MA của tôi</h1>
 
 </div>
 
