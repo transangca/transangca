@@ -4,15 +4,15 @@
     <img src="https://komarev.com/ghpvc/?username=transangca&style=flat-square&color=71dfe7" alt="Profile Views" />
   </a>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,17,29&height=140&section=header&text=TRANH%20THANH%20SANG&fontSize=42&fontColor=71DFE7&animation=twinkling&fontAlignY=35" width="100%" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,17,29&height=140&section=header&text=THANHSANGDEV&fontSize=42&fontColor=71DFE7&animation=twinkling&fontAlignY=35" width="100%" alt="Banner" />
 
   <h1>👋 Xin chào, tôi là <code>Trần Thanh Sang</code> — <code>ThanhSangDev</code></h1>
 
-  <h3><i>"Code sạch · Tư duy hệ thống · Giao diện có hồn · Sản phẩm chạy production thật"</i></h3>
+  <h3><i>"Developer đang học hỏi · Code sạch · Giao diện chỉn chu · Ship sản phẩm thật"</i></h3>
 
   <p>
     <img src="https://img.shields.io/badge/FPT%20Polytechnic-Alumni-00629B?style=for-the-badge&logo=github&logoColor=white" alt="FPT Polytechnic" />
-    <img src="https://img.shields.io/badge/FULLSTACK-Web%20%7C%20App%20%7C%20Game%20%7C%20Bot%20%7C%20AI%20%7C%20Stock-FFE652?style=for-the-badge&logo=github&logoColor=121212" alt="Fullstack" />
+    <img src="https://img.shields.io/badge/DEVELOPER-Web%20%7C%20Game%20%7C%20Bot%20%7C%20Automation-FFE652?style=for-the-badge&logo=github&logoColor=121212" alt="Developer" />
     <img src="https://img.shields.io/badge/Vietnam-%F0%9F%87%BB%F0%9F%87%B3-121212?style=for-the-badge" alt="Vietnam" />
   </p>
 
@@ -28,15 +28,15 @@
 
 ## 📖 Tiểu sử / Vibe
 
-Tốt nghiệp **FPT Polytechnic**, tôi là a **Full-stack Builder** kiểu "vừa thiết kế được giao diện đẹp, vừa đào được hệ thống sâu, vừa đóng gói ra sản phẩm thật". Tôi không chỉ viết code chạy được — tôi xây **trải nghiệm**, **bảo mật**, **hiệu năng** và **khả năng thương mại hóa**.
+Tôi là **Trần Thanh Sang**, lập trình viên từ **FPT Polytechnic**. Với tôi, mỗi dự án là một dịp để học thêm: từ thiết kế giao diện, xây API, đến bảo mật và tối ưu để sản phẩm chạy ổn định. Chưa phải là giỏi nhất, nhưng luôn cẩn thận và muốn mọi thứ mình giao ra đều chỉn chu.
 
-> *Từ một dòng CSS căn chỉnh pixel, đến kiến trúc API trên Edge, từ con bot tự động trả lời khách hàng, đến một thế giới 2D/3D hay thuật toán phân tích chứng khoán — tôi đều thích tự tay làm cho nó "chuyên nghiệp nhất có thể".*
+> *Từ một dòng CSS, một con bot Telegram/Zalo, đến một bản game 2D/3D hay bảng phân tích chứng khoán — tôi thích tự tay làm, test kỹ và cải tiến dần từng ngày.*
 
-**Vibe làm việc:** `Clean Architecture` · `Pixel-perfect UI` · `Security-first` · `Production-ready` · `Không boilerplate rác` · `Luôn ship`
+**Vibe làm việc:** `Học hỏi mỗi ngày` · `Code sạch` · `UI chỉn chu` · `Test kỹ` · `Giao đúng hạn`
 
-| Trục | Tôi làm được gì |
+| Trục | Nội dung tôi đang học &amp; triển khai |
 | :--- | :--- |
-| 🌐 **Web App & Website** | Thiết kế website chuẩn SEO, Landing / E-commerce / Admin Dashboard, JWT / TOTP 2FA, thanh toán VietQR, realtime chat, deploy Cloudflare Workers / VPS |
+| 🌐 **Web App & Website** | Website chuẩn SEO, Landing / E-commerce / Admin, xác thực &amp; 2FA, thanh toán VietQR, chat realtime, deploy Workers / VPS |
 | 📱 **Phần mềm & Desktop / Mobile** | Ứng dụng desktop, tool nội bộ, API service, tối ưu DB, đóng gói & tự động hóa CI/CD |
 | 🎮 **Game 2D / 3D** | Game logic & gameplay, sprite/animation, physics, UI/HUD, Unity (C#), Godot (GDScript), Unreal (C++), WebGL / Three.js |
 | 📈 **Chứng khoán & Dữ liệu** | Crawler dữ liệu thị trường, phân tích kỹ thuật, backtest chiến lược, dashboard biểu đồ, bot tín hiệu / TradingView Pine Script |
@@ -62,7 +62,7 @@ Tốt nghiệp **FPT Polytechnic**, tôi là a **Full-stack Builder** kiểu "v�
 </p>
 
 <details>
-<summary>📚 <b>Bảng tổng hợp ngôn ngữ &amp; stack theo chuyên ngành</b> (bấm để mở)</summary>
+<summary>📚 <b>Bảng ngôn ngữ &amp; stack theo từng mảng</b> (bấm để mở)</summary>
 
 | Nhóm | Ngôn ngữ / Công nghệ |
 | :--- | :--- |
@@ -77,11 +77,11 @@ Tốt nghiệp **FPT Polytechnic**, tôi là a **Full-stack Builder** kiểu "v�
 
 </details>
 
-## 🚀 Tổng hợp toàn bộ dự án & lĩnh vực tôi có thể implement
+## 🚀 Danh sách dự án & lĩnh vực đang theo đuổi
 
-> Mỗi dòng là một **hướng sản phẩm hoàn chỉnh** có thể thiết kế → code → bảo mật → deploy → vận hành → bán.
+> Đây là danh sách các **hướng dự án tôi muốn/đang học và xây dần** — mục tiêu là từng cái làm ra đều sạch, chạy ổn định và có thể đưa vào thực tế.
 
-| # | Dự án / Lĩnh vực | Phạm vi implementation chuyên nghiệp |
+| # | Dự án / Lĩnh vực | Phạm vi dự kiến / đã triển khai |
 | :---: | :--- | :--- |
 | **01** | 🌐 **[CODEMMO.VN](https://github.com/transangca/codemmo-vn)** — Nền tảng thiết kế website SEO & cộng đồng MMO | Fullstack Cloudflare Workers + KV, Admin ẩn `/admin` + TOTP 2FA, blog SEO, chợ giao diện/source có giá & demo, cộng đồng like/comment/share, chat 1-1, ví & VietQR, i18n VI/EN/ZH, CI/CD GitHub Actions. **Live:** [codemmo-vn.sangdevthanh.workers.dev](https://codemmo-vn.sangdevthanh.workers.dev) · [`/admin`](https://codemmo-vn.sangdevthanh.workers.dev/admin) |
 | **02** | 🛍️ E-commerce / Shop MMO & bán lẻ | Catalog, giỏ hàng, checkout, mã giảm giá, quản lý kho, đơn hàng, đánh giá, VietQR / MoMo / chuyển khoản, Admin báo cáo doanh thu |
@@ -128,7 +128,7 @@ Tốt nghiệp **FPT Polytechnic**, tôi là a **Full-stack Builder** kiểu "v�
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553dd.gif" width="100%" alt="Footer Divider" />
-  <sub><b>Trần Thanh Sang · ThanhSangDev</b> — <code>Fullstack Builder · Web / App / Game 2D-3D / Stock / Bot / Sale / UI-UX</code></sub>
+  <sub><b>Trần Thanh Sang · ThanhSangDev</b> — <code>Developer · Web / Game / Bot / Automation / UI</code></sub>
   <br/>
-  <sub><i>"Học tại FPT Polytechnic · Code bằng tư duy kỹ sư, hoàn thiện bằng con mắt nhà thiết kế."</i></sub>
+  <sub><i>"Học tại FPT Polytechnic · Chậm mà chắc, code sạch từng dòng."</i></sub>
 </div>
