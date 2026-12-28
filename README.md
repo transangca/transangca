@@ -41,22 +41,23 @@
 | :---: | :--- | :--- |
 | **01** | 🌐 **[CODEMMO.VN](https://github.com/transangca/codemmo-vn)** — Nền tảng thiết kế website SEO & cộng đồng MMO | Fullstack Cloudflare Workers + KV, Admin ẩn `/admin` + TOTP 2FA, blog SEO, chợ giao diện/source có giá & demo, cộng đồng like/comment/share, chat 1-1, ví & VietQR, i18n VI/EN/ZH, CI/CD GitHub Actions. **Live:** [codemmo-vn.sangdevthanh.workers.dev](https://codemmo-vn.sangdevthanh.workers.dev) · [`/admin`](https://codemmo-vn.sangdevthanh.workers.dev/admin) |
 | **02** | 🌐 **[fakehay.live](https://github.com/transangca/fakehay-live)** — Mã nguồn web app PHP/MySQL (admin + client) | Giao diện quản trị & khách hàng bằng PHP, MySQL, Composer (PHPMailer, Google API, Cloudflare), tài nguyên tĩnh CSS/JS/fonts/images và file SQL mẫu. **Repo:** [github.com/transangca/fakehay-live](https://github.com/transangca/fakehay-live) |
-| **03** | 🛍️ E-commerce / Shop MMO & bán lẻ | Catalog, giỏ hàng, checkout, mã giảm giá, quản lý kho, đơn hàng, đánh giá, VietQR / MoMo / chuyển khoản, Admin báo cáo doanh thu |
-| **04** | 🏢 Website doanh nghiệp & Landing chuẩn SEO | Technical SEO (sitemap, schema, meta, Core Web Vitals), landing chuyển đổi, form lead, tối ưu tốc độ, responsive đa thiết bị |
-| **05** | 📊 Dashboard quản trị & SaaS | RBAC phân quyền, multi-tenant, biểu đồ Chart.js / ECharts, báo cáo realtime, audit log, export Excel/PDF |
-| **06** | 🔐 Hệ thống xác thực & bảo mật | PBKDF2 / bcrypt, JWT, session HttpOnly, **TOTP 2FA (Google Auth / Authy)**, rate-limit, CSRF, phân quyền, log đăng nhập |
-| **07** | 💳 Thanh toán & Fintech tích hợp | **VietQR động**, webhook đối soát giao dịch, ví nội bộ, lịch sử nạp/rút, hóa đơn, đối soát tự động |
-| **08** | 💬 Mạng xã hội & Cộng đồng | Feed, like/comment/share, follow, nhắn tin realtime (WebSocket / SSE), thông báo, tích xanh, kiểm duyệt nội dung |
-| **09** | 🤖 Telegram Bot chuyên nghiệp | Bot bán hàng / CSKH / thông báo đơn, menu inline, thanh toán, cron nhắc lịch, kết nối API & database, admin panel |
-| **10** | 💙 Zalo OA / Zalo Bot & Automation | Gửi tin hàng loạt có kiểm soát, auto-reply theo từ khóa, thu thập lead, gắn tag khách hàng, luồng chốt sale |
-| **11** | 💼 Hệ thống Sale / CRM & phễu bán hàng | Quản lý lead → deal → hợp đồng → thanh toán, pipeline kéo thả, nhắc chăm sóc, báo cáo KPI, tự động hóa bán hàng |
-| **12** | 📈 Chứng khoán & Phân tích thị trường | Crawler giá/phiên, indicator (RSI/MACD/EMA/Bollinger), backtest chiến lược, dashboard P&L, bot cảnh báo tín hiệu, **Pine Script** |
-| **13** | 🎮 Game 2D | Platformer / Arcade / RPG, sprite animation, physics, collision, inventories, save/load, score & leaderboard, UI/HUD |
-| **14** | 🕹️ Game 3D | Unity / Godot / Unreal, character controller, camera, ánh sáng, shader, terrain, AI NPC, multiplayer cơ bản, tối ưu hiệu năng |
-| **15** | 🌐 Web Game / Three.js | Game chạy trình duyệt, 3D model, particle, tương tác realtime, socket multiplayer nhẹ |
-| **16** | 🖥️ Phần mềm Desktop & Tool nội bộ | Ứng dụng quản lý, tool crawl/auto, tiện ích đóng gói Electron / Python GUI, tự động hóa quy trình văn phòng |
-| **17** | 📱 Mobile App & PWA | PWA cài được, ứng dụng diện thoại responsive, push notification, offline cache, tích hợp API |
-| **18** | 🎨 UI/UX & Design System | Figma wireframe → prototype → code, component library, design token, icon 3D, micro-interaction, animation mượt |
-| **19** | ⚙️ DevOps & Tự động hóa | Docker, GitHub Actions CI/CD, deploy Workers/VPS, backup DB, monitoring, log & alert |
-| **20** | 🧠 AI & Xử lý dữ liệu | Python, tích hợp LLM vào bot/web, xử lý ảnh (tạo ảnh anime / remove background), phân tích dữ liệu & trực quan hóa |
-| **21** | 🎓 Nền tảng Giáo dục / E-learning | Khóa học, bài tập, lộ trình, tiến độ, quiz, chứng chỉ, thanh toán & cộng đồng học viên |
+| **04** | 📈 **[SANBOVIP](https://github.com/transangca/sanbovip)** — Nền tảng Web game dự đoán crypto (Vue + Node/Express + MySQL) | Đăng ký/đăng nhập, 2FA Google, ví đa tiền (USDT/BTC/ETH/PayPal/VND), nạp/rút PayPal + VND + BEP-20, game cược TĂNG/GIẢM giá Binance realtime, WebSocket, hoa hồng đại lý F1–F7 & VIP, Lucky Draw, Champion, Telegram Bot, SMTP email, Admin CMS `/portal`; MIT License. **Repo:** [github.com/transangca/sanbovip](https://github.com/transangca/sanbovip) |
+| **04** | 🛍️ E-commerce / Shop MMO & bán lẻ | Catalog, giỏ hàng, checkout, mã giảm giá, quản lý kho, đơn hàng, đánh giá, VietQR / MoMo / chuyển khoản, Admin báo cáo doanh thu |
+| **05** | 🏢 Website doanh nghiệp & Landing chuẩn SEO | Technical SEO (sitemap, schema, meta, Core Web Vitals), landing chuyển đổi, form lead, tối ưu tốc độ, responsive đa thiết bị |
+| **06** | 📊 Dashboard quản trị & SaaS | RBAC phân quyền, multi-tenant, biểu đồ Chart.js / ECharts, báo cáo realtime, audit log, export Excel/PDF |
+| **07** | 🔐 Hệ thống xác thực & bảo mật | PBKDF2 / bcrypt, JWT, session HttpOnly, **TOTP 2FA (Google Auth / Authy)**, rate-limit, CSRF, phân quyền, log đăng nhập |
+| **08** | 💳 Thanh toán & Fintech tích hợp | **VietQR động**, webhook đối soát giao dịch, ví nội bộ, lịch sử nạp/rút, hóa đơn, đối soát tự động |
+| **09** | 💬 Mạng xã hội & Cộng đồng | Feed, like/comment/share, follow, nhắn tin realtime (WebSocket / SSE), thông báo, tích xanh, kiểm duyệt nội dung |
+| **10** | 🤖 Telegram Bot chuyên nghiệp | Bot bán hàng / CSKH / thông báo đơn, menu inline, thanh toán, cron nhắc lịch, kết nối API & database, admin panel |
+| **11** | 💙 Zalo OA / Zalo Bot & Automation | Gửi tin hàng loạt có kiểm soát, auto-reply theo từ khóa, thu thập lead, gắn tag khách hàng, luồng chốt sale |
+| **12** | 💼 Hệ thống Sale / CRM & phễu bán hàng | Quản lý lead → deal → hợp đồng → thanh toán, pipeline kéo thả, nhắc chăm sóc, báo cáo KPI, tự động hóa bán hàng |
+| **13** | 📈 Chứng khoán & Phân tích thị trường | Crawler giá/phiên, indicator (RSI/MACD/EMA/Bollinger), backtest chiến lược, dashboard P&L, bot cảnh báo tín hiệu, **Pine Script** |
+| **14** | 🎮 Game 2D | Platformer / Arcade / RPG, sprite animation, physics, collision, inventories, save/load, score & leaderboard, UI/HUD |
+| **15** | 🕹️ Game 3D | Unity / Godot / Unreal, character controller, camera, ánh sáng, shader, terrain, AI NPC, multiplayer cơ bản, tối ưu hiệu năng |
+| **16** | 🌐 Web Game / Three.js | Game chạy trình duyệt, 3D model, particle, tương tác realtime, socket multiplayer nhẹ |
+| **17** | 🖥️ Phần mềm Desktop & Tool nội bộ | Ứng dụng quản lý, tool crawl/auto, tiện ích đóng gói Electron / Python GUI, tự động hóa quy trình văn phòng |
+| **18** | 📱 Mobile App & PWA | PWA cài được, ứng dụng diện thoại responsive, push notification, offline cache, tích hợp API |
+| **19** | 🎨 UI/UX & Design System | Figma wireframe → prototype → code, component library, design token, icon 3D, micro-interaction, animation mượt |
+| **20** | ⚙️ DevOps & Tự động hóa | Docker, GitHub Actions CI/CD, deploy Workers/VPS, backup DB, monitoring, log & alert |
+| **21** | 🧠 AI & Xử lý dữ liệu | Python, tích hợp LLM vào bot/web, xử lý ảnh (tạo ảnh anime / remove background), phân tích dữ liệu & trực quan hóa |
+| **22** | 🎓 Nền tảng Giáo dục / E-learning | Khóa học, bài tập, lộ trình, tiến độ, quiz, chứng chỉ, thanh toán & cộng đồng học viên |
